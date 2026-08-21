@@ -1,6 +1,6 @@
 def test_submit_labels(client):
     response = client.post("/api/labels", json={
-        "pair_id": 999,
+        "pair_id": 1,
         "annotator_id": "test",
         "chosen": "A"
     })
