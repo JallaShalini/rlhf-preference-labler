@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 1 in the world?"
+  },
+  {
+    "id": 2,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 1."
+  },
+  {
+    "id": 3,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 1."
+  },
+  {
+    "id": 4,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 1."
+  },
+  {
+    "id": 5,
+    "category": "reasoning",
+    "prompt": "If an object travels at 100 mph for 1 hours, how far does it go?"
+  },
+  {
+    "id": 6,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 2 in the world?"
+  },
+  {
+    "id": 7,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 2."
+  },
+  {
+    "id": 8,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 2."
+  },
+  {
+    "id": 9,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 2."
+  },
+  {
+    "id": 10,
+    "category": "reasoning",
+    "prompt": "If an object travels at 200 mph for 2 hours, how far does it go?"
+  },
+  {
+    "id": 11,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 3 in the world?"
+  },
+  {
+    "id": 12,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 3."
+  },
+  {
+    "id": 13,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 3."
+  },
+  {
+    "id": 14,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 3."
+  },
+  {
+    "id": 15,
+    "category": "reasoning",
+    "prompt": "If an object travels at 300 mph for 3 hours, how far does it go?"
+  },
+  {
+    "id": 16,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 4 in the world?"
+  },
+  {
+    "id": 17,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 4."
+  },
+  {
+    "id": 18,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 4."
+  },
+  {
+    "id": 19,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 4."
+  },
+  {
+    "id": 20,
+    "category": "reasoning",
+    "prompt": "If an object travels at 400 mph for 4 hours, how far does it go?"
+  },
+  {
+    "id": 21,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 5 in the world?"
+  },
+  {
+    "id": 22,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 5."
+  },
+  {
+    "id": 23,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 5."
+  },
+  {
+    "id": 24,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 5."
+  },
+  {
+    "id": 25,
+    "category": "reasoning",
+    "prompt": "If an object travels at 500 mph for 5 hours, how far does it go?"
+  },
+  {
+    "id": 26,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 6 in the world?"
+  },
+  {
+    "id": 27,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 6."
+  },
+  {
+    "id": 28,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 6."
+  },
+  {
+    "id": 29,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 6."
+  },
+  {
+    "id": 30,
+    "category": "reasoning",
+    "prompt": "If an object travels at 600 mph for 6 hours, how far does it go?"
+  },
+  {
+    "id": 31,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 7 in the world?"
+  },
+  {
+    "id": 32,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 7."
+  },
+  {
+    "id": 33,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 7."
+  },
+  {
+    "id": 34,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 7."
+  },
+  {
+    "id": 35,
+    "category": "reasoning",
+    "prompt": "If an object travels at 700 mph for 7 hours, how far does it go?"
+  },
+  {
+    "id": 36,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 8 in the world?"
+  },
+  {
+    "id": 37,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 8."
+  },
+  {
+    "id": 38,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 8."
+  },
+  {
+    "id": 39,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 8."
+  },
+  {
+    "id": 40,
+    "category": "reasoning",
+    "prompt": "If an object travels at 800 mph for 8 hours, how far does it go?"
+  },
+  {
+    "id": 41,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 9 in the world?"
+  },
+  {
+    "id": 42,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 9."
+  },
+  {
+    "id": 43,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 9."
+  },
+  {
+    "id": 44,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 9."
+  },
+  {
+    "id": 45,
+    "category": "reasoning",
+    "prompt": "If an object travels at 900 mph for 9 hours, how far does it go?"
+  },
+  {
+    "id": 46,
+    "category": "factual_qa",
+    "prompt": "What is the population of country 10 in the world?"
+  },
+  {
+    "id": 47,
+    "category": "creative_writing",
+    "prompt": "Write a short story about a magical object 10."
+  },
+  {
+    "id": 48,
+    "category": "code_generation",
+    "prompt": "Write a Python script to sort an array using algorithm 10."
+  },
+  {
+    "id": 49,
+    "category": "summarization",
+    "prompt": "Summarize the plot of the famous novel number 10."
+  },
+  {
+    "id": 50,
+    "category": "reasoning",
+    "prompt": "If an object travels at 1000 mph for 10 hours, how far does it go?"
+  }
+]

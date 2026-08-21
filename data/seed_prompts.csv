@@ -1,0 +1,51 @@
+id,category,prompt
+1,factual_qa,What is the population of country 1 in the world?
+2,creative_writing,Write a short story about a magical object 1.
+3,code_generation,Write a Python script to sort an array using algorithm 1.
+4,summarization,Summarize the plot of the famous novel number 1.
+5,reasoning,"If an object travels at 100 mph for 1 hours, how far does it go?"
+6,factual_qa,What is the population of country 2 in the world?
+7,creative_writing,Write a short story about a magical object 2.
+8,code_generation,Write a Python script to sort an array using algorithm 2.
+9,summarization,Summarize the plot of the famous novel number 2.
+10,reasoning,"If an object travels at 200 mph for 2 hours, how far does it go?"
+11,factual_qa,What is the population of country 3 in the world?
+12,creative_writing,Write a short story about a magical object 3.
+13,code_generation,Write a Python script to sort an array using algorithm 3.
+14,summarization,Summarize the plot of the famous novel number 3.
+15,reasoning,"If an object travels at 300 mph for 3 hours, how far does it go?"
+16,factual_qa,What is the population of country 4 in the world?
+17,creative_writing,Write a short story about a magical object 4.
+18,code_generation,Write a Python script to sort an array using algorithm 4.
+19,summarization,Summarize the plot of the famous novel number 4.
+20,reasoning,"If an object travels at 400 mph for 4 hours, how far does it go?"
+21,factual_qa,What is the population of country 5 in the world?
+22,creative_writing,Write a short story about a magical object 5.
+23,code_generation,Write a Python script to sort an array using algorithm 5.
+24,summarization,Summarize the plot of the famous novel number 5.
+25,reasoning,"If an object travels at 500 mph for 5 hours, how far does it go?"
+26,factual_qa,What is the population of country 6 in the world?
+27,creative_writing,Write a short story about a magical object 6.
+28,code_generation,Write a Python script to sort an array using algorithm 6.
+29,summarization,Summarize the plot of the famous novel number 6.
+30,reasoning,"If an object travels at 600 mph for 6 hours, how far does it go?"
+31,factual_qa,What is the population of country 7 in the world?
+32,creative_writing,Write a short story about a magical object 7.
+33,code_generation,Write a Python script to sort an array using algorithm 7.
+34,summarization,Summarize the plot of the famous novel number 7.
+35,reasoning,"If an object travels at 700 mph for 7 hours, how far does it go?"
+36,factual_qa,What is the population of country 8 in the world?
+37,creative_writing,Write a short story about a magical object 8.
+38,code_generation,Write a Python script to sort an array using algorithm 8.
+39,summarization,Summarize the plot of the famous novel number 8.
+40,reasoning,"If an object travels at 800 mph for 8 hours, how far does it go?"
+41,factual_qa,What is the population of country 9 in the world?
+42,creative_writing,Write a short story about a magical object 9.
+43,code_generation,Write a Python script to sort an array using algorithm 9.
+44,summarization,Summarize the plot of the famous novel number 9.
+45,reasoning,"If an object travels at 900 mph for 9 hours, how far does it go?"
+46,factual_qa,What is the population of country 10 in the world?
+47,creative_writing,Write a short story about a magical object 10.
+48,code_generation,Write a Python script to sort an array using algorithm 10.
+49,summarization,Summarize the plot of the famous novel number 10.
+50,reasoning,"If an object travels at 1000 mph for 10 hours, how far does it go?"
